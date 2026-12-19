@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es-PY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Pyhare · La noche de los siete | OSKR Game Studio</title>
+  <meta name="description" content="Seguí a Arami por el monte paraguayo en busca de Kuarahy. Mirá el tráiler y escenas de Pyhare, una aventura en 3D inspirada en las leyendas guaraníes.">
+  <meta name="theme-color" content="#0c1124">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PY">
+  <meta property="og:title" content="Pyhare · La noche de los siete">
+  <meta property="og:description" content="Siete guardianes conocen el camino. ¿Hasta dónde llegarías por tu hermano?">
+  <meta property="og:image" content="https://ogonzalezl.github.io/pyhare-web/media/portada.png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="500">
+  <meta property="og:image:alt" content="Arami y Mbói Tu’ĩ frente a una cascada bajo la luna.">
+  <meta property="og:url" content="https://ogonzalezl.github.io/pyhare-web/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://ogonzalezl.github.io/pyhare-web/">
+  <link rel="icon" href="media/arami.png">
+  <link rel="apple-touch-icon" href="media/arami.png">
+  <link rel="preload" href="media/monte.webp" as="image">
+  <link rel="stylesheet" href="sitio.css">
+  <script src="sitio.js" defer></script>
+</head>
+<body id="inicio">
+<a class="skip" href="#historia">Saltar al contenido</a>
+<header>
+  <nav aria-label="Navegación principal">
+    <a class="brand" href="#inicio" aria-label="OSKR Game Studio, inicio"><img src="media/oskr.png" width="706" height="736" alt="OSKR Game Studio"></a>
+    <div class="links"><a href="#historia">Historia</a><a href="#galeria">Galería</a><a href="#ayuda">Ayuda</a></div>
+    <a class="contact" href="#contacto"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Contacto</a>
+  </nav>
+</header>
+<main>
+  <section class="cover" aria-labelledby="nombre">
+    <img class="art" width="1795" height="876" src="media/monte.webp" fetchpriority="high" alt="Arami levanta su antorcha ante Mbói Tu’ĩ a orillas de un río iluminado por la luna.">
+    <div class="sparks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="hero-content">
+      <h1 id="nombre"><span class="sr">Pyhare · </span>La noche de los siete</h1>
+      <a class="watch" id="ver" href="media/trailer.mp4" aria-label="Ver tráiler de Pyhare, 39 segundos">
+        <svg width="19" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2Q4 0 6 1L18 9Q20 10 18 11L6 19Q4 20 4 18Z"/></svg>Ver tráiler
+      </a>
+    </div>
+    <a href="#historia" class="journey" aria-label="Descubrir la historia">
+      <span>Una aventura paraguaya</span>
+      <svg width="32" height="22" viewBox="0 0 32 22" aria-hidden="true"><path d="M2 5 16 19 30 5M10 5 16 11 22 5"/></svg>
+    </a>
+  </section>
+  <section id="historia" class="story wrap">
+    <div class="story-title">
+      <div class="overline">La historia</div>
+      <h2>¿Hasta dónde llegarías<br> por <em>tu hermano?</em></h2>
+    </div>
+    <div class="story-text">
+      <p>Una noche, Kuarahy se alejó del fogón detrás de unas luciérnagas. Cuando su hermana Arami alcanzó a verlo entre los árboles, Teju Jagua ya se lo llevaba.</p>
+      <p>Sos Arami. Con la antorcha en alto, seguí sus huellas por diez mapas del monte paraguayo. Siete guardianes te esperan. Y cuando oigas la voz de Kuarahy, escuchá bien. Hasta el río sabe imitarla.</p>
+    </div>
+  </section>
+  <section class="gallery wrap" id="galeria" aria-label="Galería de imágenes del juego" aria-roledescription="carrusel" tabindex="0">
+    <div class="overline">Capturas del juego</div>
+    <div class="rail">
+      <h2 id="scene" aria-live="polite">La furia de Teju Jagua</h2>
+      <div class="controls">
+        <span class="count"><b id="num">01</b> / 08</span>
+        <button id="prev" aria-label="Imagen anterior"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 4 7.5 12 15.5 20"/></svg></button>
+        <button id="next" aria-label="Imagen siguiente"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 4 16.5 12 8.5 20"/></svg></button>
+      </div>
+    </div>
+    <a class="frame" href="media/01.webp" id="openShot" aria-label="Ampliar captura">
+      <img src="media/01.webp" id="shot" width="1920" height="1080" loading="lazy" alt="Arami esquiva las llamas en un puente sobre la lava mientras Teju Jagua la persigue.">
+      <span><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg></span>
+    </a>
+    <div class="thumbs">
+      <a href="media/01.webp" aria-label="La furia de Teju Jagua" aria-current="true"><img width="1920" height="1080" loading="lazy" src="media/01.webp" alt="Arami esquiva las llamas en un puente sobre la lava mientras Teju Jagua la persigue."></a>
+      <a href="media/02.webp" aria-label="El río del Ypoá"><img width="1920" height="1080" loading="lazy" src="media/02.webp" alt="Arami rema en canoa entre las rocas del río Ypoá. Un remolino la espera más adelante."></a>
+      <a href="media/03.webp" aria-label="La gruta del eco"><img width="1920" height="1080" loading="lazy" src="media/03.webp" alt="Con la antorcha en alto, Arami salta sobre la lava entre dos plataformas a la luz de la luna."></a>
+      <a href="media/04.webp" aria-label="Colibríes de fuego"><img width="1920" height="1080" loading="lazy" src="media/04.webp" alt="Arami combina sus poderes y los colibríes de fuego forman un círculo a su alrededor."></a>
+      <a href="media/05.webp" aria-label="La fuerza del jaguareté"><img width="1920" height="1080" loading="lazy" src="media/05.webp" alt="Arami se transforma en jaguareté y salta una barrera de madera en un camino de tierra roja."></a>
+      <a href="media/06.webp" aria-label="El rastro de Kuarahy"><img width="1920" height="1080" loading="lazy" src="media/06.webp" alt="Arami corre hacia Kuarahy, atrapado en una burbuja violeta junto a Teju Jagua."></a>
+      <a href="media/07.webp" aria-label="La voz del río"><img width="1920" height="1080" loading="lazy" src="media/07.webp" alt="Mbói Tu’ĩ, la serpiente con cabeza de loro, asoma entre los juncos y dice que el agua imita la voz de Kuarahy."></a>
+      <a href="media/08.webp" aria-label="Un poder nuevo"><img width="1920" height="1080" loading="lazy" src="media/08.webp" alt="Al llegar al nivel 16, podés elegir entre Coraje, Pies de venado y Rayo de Tupã."></a>
+    </div>
+    <p id="caption">Arami esquiva las llamas en un puente sobre la lava mientras Teju Jagua la persigue.</p>
+  </section>
+  <section class="support wrap" id="ayuda">
+    <div class="help-intro">
+      <div class="overline">Ayuda</div>
+      <h2>Antes de entrar<br>al monte</h2>
+      <p class="upcoming"><span></span>Próximamente en Android</p>
+    </div>
+    <div class="faq">
+      <details open><summary>¿Qué incluye la descarga?</summary><p>Vas a poder jugar las tres primeras zonas, con sus guardianes, sin pagar. Una única compra dentro del juego desbloquea la aventura de las zonas 4 a 10. El precio en tu moneda aparecerá en Google Play antes de confirmar. Sin suscripciones ni anuncios.</p></details>
+      <details><summary>¿Se puede jugar sin conexión?</summary><p>Sí. Para comprar el juego completo o restaurar tu compra necesitás conexión a Internet y acceso a Google Play.</p></details>
+      <details><summary>¿Cómo recupero mi compra?</summary><p>Abrí Pyhare con la misma cuenta de Google Play que usaste para comprarlo. Conectate a Internet y tocá <strong>«Ya lo compré»</strong> en la pantalla del juego completo. No hace falta volver a pagar.</p></details>
+      <details><summary>¿Dónde se guarda mi partida?</summary><p>Tu progreso se guarda en el dispositivo. Si desinstalás el juego o borrás sus datos, podés perder tu partida. Restaurar la compra recupera el acceso a las zonas de pago. El progreso anterior se guarda por separado.</p></details>
+      <details><summary>¿En qué idioma está el juego?</summary><p>Las voces están en español. Los textos están disponibles en español, inglés, portugués, francés, italiano y alemán.</p></details>
+    </div>
+  </section>
+  <section id="contacto" class="contact-block">
+    <img src="media/arami.png" loading="lazy" alt="" width="80" height="80">
+    <div><h2>¿Necesitás ayuda?</h2><p>Contanos en qué mapa estás y qué modelo de celular usás.</p></div>
+    <a href="mailto:oscantogl@gmail.com?subject=Pyhare%20%E2%80%93%20Soporte" class="email">oscantogl@gmail.com <span aria-hidden="true">↗</span></a>
+  </section>
+</main>
+<footer>
+  <div class="wrap bottom">
+    <div><strong>© 2026 OSKR Game Studio</strong><br>Hecho en Paraguay con Godot Engine</div>
+    <div class="foot-links"><a href="https://ogonzalezl.github.io/pyhare-privacidad/">Privacidad</a><a href="#creditos" id="seeCredits">Créditos</a><a href="#inicio">Volver arriba ↑</a></div>
+  </div>
+  <details id="creditos" class="wrap"><summary>Créditos del tráiler</summary>
+    <p>Narración en español con la voz Emily Duarte de ElevenLabs. <a href="https://godotengine.org/press/">Logo de Godot Engine</a> © 2017 Andrea Calabró, adaptado de tamaño sin cambiar las proporciones. <a href="https://creativecommons.org/licenses/by/4.0/">Licencia CC BY 4.0</a> · <a href="https://github.com/godotengine/godot/blob/master/misc/logo/LICENSE.txt">Crédito original</a>.</p>
+  </details>
+</footer>
+<dialog id="cinema" aria-label="Tráiler de Pyhare">
+  <button class="close" aria-label="Cerrar tráiler" autofocus>×</button>
+  <video controls playsinline preload="none" poster="media/monte.webp" width="1280" height="720">
+    <source src="media/trailer.mp4" type="video/mp4">
+    <track kind="captions" src="media/trailer.es.vtt" label="Español" srclang="es" default>
+  </video>
+</dialog>
+<dialog id="full" aria-label="Captura ampliada">
+  <button class="close" aria-label="Cerrar imagen" autofocus>×</button>
+  <img alt="" width="1920" height="1080">
+  <div class="zoom-controls"><button aria-label="Imagen anterior">←</button><span aria-live="polite"></span><button aria-label="Imagen siguiente">→</button></div>
+</dialog>
+</body>
+</html>
